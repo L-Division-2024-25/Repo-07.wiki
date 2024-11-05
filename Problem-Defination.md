@@ -786,29 +786,16 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <head>
 
                                                                Problem Definition
-				
-The main purpose of a vending machine is to provide convenient, automated access to a variety of snacks, beverages, and other products without the need for human interaction. In daily life, these machines offer a quick solution for people at an instant, it is reliable source in workplaces, schools, and public places. it also saves time by allowing user to make instant purchases, particularly when traditional stores are not readily available. Vending machines also offer healthy options beside classic snacks.
+The device should be portable and consume less power, allowing for various types of payment . it must feature a screen for displaying transaction details and user interaction . In addition to it should be rechargable aequipped with wireless connectivity to enable quick transactions.this setup enhances accessibility for users,minimizes cost and has a small footprint,making it deal for diverse environments.                                                                             it should be suitable for various location while maintaining efficiency.it should be user freindly to ensure seemless experience for all the users.A screen shoulb be there for interaction,allowing user to view option and instruction easily.a wireless connection is necessary for real time data reporting and transaction processing.generating bill or receipt is crucial for transparency and record keeping.it should be realiable and low cost effective.the design should accommodate user with disability.                                                                                                                                                                                                                                                               Allocating costs to the right cost centers is important for tracking expenses within a business. Generating accurate bills ensures that users are charged correctly for what they purchase. Additionally, dispensing items correctly, helps to maintain user trust. Together, these tasks support smooth operations and clear financial reporting.				
+
 
 NEED STATEMENT				
 
-
+The main purpose of a vending machine is to provide convenient, automated access to a variety of snacks, beverages, and other products without the need for human interaction. In daily life, these machines offer a quick solution for people at an instant, it is reliable source in workplaces, schools, and public places. it also saves time by allowing user to make instant purchases, particularly when traditional stores are not readily available. Vending machines also offer healthy options beside classic snacks.
 
 
 OBJECTIVES
-
-Portability
-Less power consumption
-User friendly
-Mode of payment
-Digital screen
-Rechargeable 
-Wireless connection
-Items types
-Quick transaction
-Accessibility 
-Low operational cost
-Small Footprint
-Passive income stream	
+	
 
 Problem definition 1.1	
 				
@@ -817,23 +804,7 @@ The device should be portable and consume less power, allowing for various types
 
 OBJECTIVES AND CONSTRAINTS 
 
-Portability
-Less power consumption
-User friendly
-Mode of payment
-Digital screen
-Rechargeable 
-Wireless connection
-Items types
-Quick transaction
-Accessibility 
-Low operational cost
-Small Footprint
-Passive income stream
-Cost effective
-Capacity of the item
-Bilingual
-24*7 Availability									
+									
 			
 				
 
@@ -843,29 +814,10 @@ The device should be portable and consume less power, allowing for various types
 
 
 OBJECTIVES ,CONSTRAINTS AND FUNCTIONS
-Portability
-Less power consumption
-User friendly
-Mode of payment
-Digital screen
-Rechargeable 
-Wireless connection
-Items types
-Quick transaction
-Accessibility 
-Low operational cost
-Small Footprint
-Passive income stream
-Cost effective
-Capacity of the item
-Bilingual
-24*7 Availability 
-Allocation to cost center and reporting
-Generation of bill
-Dispensing correctly
+
 	       					
 
 
 Problem definition 1.3	
 				
-Vending machines today offer several advantages that make them increasingly popular. Their portability allows them to be easily relocated, and they typically consume less power, making them energy-efficient. User-friendly interfaces, along with digital screens, enhance the customer experience, while various modes of payment ensure convenience for users. Many machines are rechargeable and feature wireless connections, which allow for easy updates and maintenance. They offer a wide range of item types, ensuring quick transactions and greater accessibility for customers. With low operational costs and a small footprint, they can fit into various locations without taking up much space. Additionally, vending machines can serve as a passive income stream, proving to be cost-effective investments. Their capacity for different products, bilingual options, and 24/7 availability make them a versatile choice for many settings. They also provide allocation to cost centers and detailed reporting, along with the capability to generate bills and dispense items correctly.			
+The device should be portable and consume less power, allowing for various types of payment . it must feature a screen for displaying transaction details and user interaction . In addition to it should be rechargable aequipped with wireless connectivity to enable quick transactions.this setup enhances accessibility for users,minimizes cost and has a small footprint,making it deal for diverse environments.                                                                             it should be suitable for various location while maintaining efficiency.it should be user freindly to ensure seemless experience for all the users.A screen shoulb be there for interaction,allowing user to view option and instruction easily.a wireless connection is necessary for real time data reporting and transaction processing.generating bill or receipt is crucial for transparency and record keeping.it should be realiable and low cost effective.the design should accommodate user with disability.                                                                                                                                                                                                                                                               Allocating costs to the right cost centers is important for tracking expenses within a business. Generating accurate bills ensures that users are charged correctly for what they purchase. Additionally, dispensing items correctly, helps to maintain user trust. Together, these tasks support smooth operations and clear financial reporting.			
