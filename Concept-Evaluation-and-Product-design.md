@@ -5,7 +5,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=PowerPoint.Slide>
 <meta name=Generator content="Microsoft PowerPoint 15">
-<style>
+
 <!--tr
 	{mso-height-source:auto;}
 col
@@ -81,7 +81,7 @@ td
 	padding-left:1.8pt;
 	padding-right:1.8pt;}
 -->
-</style>
+
 </head>
 
 <body>
@@ -110,7 +110,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=PowerPoint.Slide>
 <meta name=Generator content="Microsoft PowerPoint 15">
-<style>
+
 <!--tr
 	{mso-height-source:auto;}
 col
@@ -272,7 +272,7 @@ td
 	padding-left:1.8pt;
 	padding-right:1.8pt;}
 -->
-</style>
+
 </head>
 
 <body>
@@ -306,7 +306,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=PowerPoint.Slide>
 <meta name=Generator content="Microsoft PowerPoint 15">
-<style>
+
 <!--tr
 	{mso-height-source:auto;}
 col
@@ -402,7 +402,7 @@ td
 	padding-left:1.11pt;
 	padding-right:1.11pt;}
 -->
-</style>
+
 </head>
 
 <body>
@@ -423,7 +423,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=PowerPoint.Slide>
 <meta name=Generator content="Microsoft PowerPoint 15">
-<style>
+
 <!--tr
 	{mso-height-source:auto;}
 col
@@ -585,7 +585,7 @@ td
 	padding-left:1.8pt;
 	padding-right:1.8pt;}
 -->
-</style>
+
 </head>
 
 <body>
@@ -599,7 +599,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=PowerPoint.Slide>
 <meta name=Generator content="Microsoft PowerPoint 15">
-<style>
+
 <!--tr
 	{mso-height-source:auto;}
 col
@@ -695,7 +695,7 @@ td
 	padding-left:1.37pt;
 	padding-right:1.37pt;}
 -->
-</style>
+
 </head>
 
 <body>
