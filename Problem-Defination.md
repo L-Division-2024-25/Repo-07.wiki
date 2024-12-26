@@ -761,7 +761,7 @@ div.WordSection1
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-
+</style>
 <![endif]--><!--[if gte mso 9]><xml>
  <o:shapedefaults v:ext="edit" spidmax="1026"/>
 </xml><![endif]--><!--[if gte mso 9]><xml>
@@ -1145,6 +1145,5 @@ div.WordSection1
   </td>
   <td valign=bottom style='border-top:none;border-left:none;border-bottom:solid black 1.0pt;
   border-right:solid black 1.0pt;mso-border-top-alt:sol
-
-
+  
 
